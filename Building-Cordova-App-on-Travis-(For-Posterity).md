@@ -1,5 +1,3 @@
-# Building the cordova app on Travis
-
 This process was extremely painful, so I thought it would be good to document here for future use.
 First, get cordova: `sudo npm install -g cordova`
 
