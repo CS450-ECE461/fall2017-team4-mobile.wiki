@@ -1,7 +1,7 @@
 This process was extremely painful, so I thought it would be good to document here for future use.
 First, get cordova: `sudo npm install -g cordova`
 
-1) Use the .travis.yml file in this directory
+1) Use the .travis.yml file in this repo
 2) `ember install ember-cli-cordova`
 3) `ember generate cordova-init <name-of-project>`
 4) `rm -rf cordova/platforms` (this will remove the automatic ios platorm from the cordova directory)
